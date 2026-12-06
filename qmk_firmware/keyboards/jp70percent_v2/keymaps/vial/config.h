@@ -5,3 +5,11 @@
 #define VIAL_TAP_DANCE_ENTRIES 8
 #define VIAL_COMBO_ENTRIES 8
 #define VIAL_KEY_OVERRIDE_ENTRIES 4
+
+// Mouse keys: kinetic speed mode (tuned for WASD mouse layer)
+#define MK_KINETIC_SPEED
+#define MOUSEKEY_DELAY 5
+#define MOUSEKEY_INTERVAL 10
+#define MOUSEKEY_MOVE_DELTA 36
+#define MOUSEKEY_INITIAL_SPEED 200
+#define MOUSEKEY_BASE_SPEED 1200
